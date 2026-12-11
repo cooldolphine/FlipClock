@@ -1,0 +1,6 @@
+# Build output
+FlipClock.exe
+FlipClock.scr
+*.exe
+*.scr
+*.pdb
