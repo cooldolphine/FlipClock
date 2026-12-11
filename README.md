@@ -4,7 +4,7 @@ A lightweight flip clock and screen saver for Windows 10, with built-in resoluti
 
 It is a single C# file with no dependencies. You build it with the compiler that already ships with Windows, so there is nothing to install.
 
-##ScreenShots
+## ScreenShots
 
 ![Flip clock](screenshots/5.jpg)
 
