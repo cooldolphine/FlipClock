@@ -8,7 +8,6 @@ It is a single C# file with no dependencies. You build it with the compiler that
 
 ![Flip clock](screenshots/5.jpg)
 
-![Settings - Clock tab](screenshots/2.jpg)
 
 ## Features
 
